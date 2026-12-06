@@ -4,18 +4,13 @@
 #include <vector>
 #include <fstream>
 
-#include "Transaction.h"
+#include "utilities.h"
 
 using std::cout, std::cin, std::vector, std::string, std::format, std::ofstream, std::ifstream;
-
-string get_str_category(int category);
 
 int main()
 {
   // Most basic things to do:
-  //
-  // 3. Git Tracking
-  // 3. Add Makefile (from scratch)
   //
   // 3. Process and analyze the data (NEXT)
   //    a. sum trans
