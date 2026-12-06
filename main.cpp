@@ -4,18 +4,9 @@
 #include <vector>
 #include <fstream>
 
+#include "Transaction.h"
+
 using std::cout, std::cin, std::vector, std::string, std::format, std::ofstream, std::ifstream;
-
-struct Transaction {
-  string  date;
-  string  cnum_tid;     // format: <4 digit card number>_<4 digit transaction ID>
-  string  bank_name;    // could be acronym too
-  string  description;
-  int     category;
-  float   amount;
-};
-
-enum CAT {COFFEE, FOOD, TECH, BOOK, RENT, TRANSPORT};
 
 string get_str_category(int category);
 
