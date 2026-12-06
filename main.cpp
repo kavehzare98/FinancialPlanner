@@ -78,38 +78,6 @@ int main()
   else
     cout << "ERROR: Unable to open file!\n";
 
-
-
-
   return 0;
 }
 
-string get_str_category(int category)
-{
-  string str_category;
-  switch (category)
-  {
-  case COFFEE:
-    str_category = "Coffee";
-    break;
-  case FOOD:
-    str_category = "Food";
-    break;
-  case TECH:
-    str_category = "Tech";
-    break;
-  case BOOK:
-    str_category = "Book";
-    break;
-  case RENT:
-    str_category = "Rent";
-    break;
-  case TRANSPORT:
-    str_category = "Transportation";
-    break;
-  default:
-    str_category = "default";
-    break;
-  }
-  return str_category;
-}
