@@ -34,7 +34,6 @@ int main()
   string card_number;
   string trans_id;
   string final_category;
-  constexpr int desc_min = 15;
   ofstream out_file;
   ifstream in_file;
 
