@@ -1,8 +1,8 @@
 GXX 	    := g++
 STD_VERSION := -std=c++20
-WARNINGS    := -Wall
-FLAGS       := $(STD_VERSION) $(WARNINGS)
-SRC_FILES   := main.cpp utilities.cpp
+WARNINGS    := -Wall -Wextra
+FLAGS       := $(STD_VERSION) $(WARNINGS) -Iinc
+SRC_FILES   := src/main.cpp src/utilities.cpp
 EXEC        := main
 
 all: main

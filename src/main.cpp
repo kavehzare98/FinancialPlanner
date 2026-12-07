@@ -42,7 +42,7 @@ int main()
 
 
   // Log to file
-  out_file.open("log.csv");
+  out_file.open("logs/log.csv");
 
   out_file << "Date,Unique_ID,Description,Category,Amount\n";
   for (Transaction t : transactions) {
@@ -55,7 +55,7 @@ int main()
   out_file.close();
 
   // Read from file
-  in_file.open("capOne_2026-12-05_transactions.csv");
+  in_file.open("data/capOne_2026-12-05_transactions.csv");
 
   // Store data, line by line in vector
   vector<string> CapitalOne_transactions;
