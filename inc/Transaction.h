@@ -1,3 +1,6 @@
+#ifndef TRANSACTION_H
+#define TRANSACTION_H
+
 #include <string>
 
 struct Transaction {
@@ -20,3 +23,4 @@ struct Transaction_CapitalOne {
 };
 
 enum CATEGORIES {COFFEE, FOOD, TECH, BOOK, RENT, TRANSPORT};
+#endif
