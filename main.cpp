@@ -8,25 +8,10 @@
 
 using std::cout, std::cin, std::vector, std::string, std::format, std::ofstream, std::ifstream;
 
+vector<string> tokenize(string raw_str);
+
 int main()
 {
-  // Most basic things to do:
-  //
-  // 3. Process and analyze the data (NEXT)
-  //    a. sum trans
-  //    b. sum by category
-  //    c. sum by day
-  //    d. metrics: average daily
-  //
-  // 4. Input validation
-  // 5. Extensive testing
-
-  // Manual Entry process for non-statement transactions
-
-  // Data I care about: date, card_num (last 4), bank_name, trans_id, description, categori, amount
-  //
-  // Statements, get in CSV format, read, and process them
-  // Input the processed data into a CSV of its own
 
   vector<Transaction> transactions;
   Transaction input;
